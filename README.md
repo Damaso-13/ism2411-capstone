@@ -1,5 +1,6 @@
 # ISM2411 Capstone — Small-Business Loan Portfolio Analysis
 
+[![Capstone video]](https://www.youtube.com/watch?v=VIDEO_ID)
 
 ## How to run it
 1. Install packages: "pip install pandas matplotlib seaborn"
